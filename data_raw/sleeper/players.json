@@ -311,7 +311,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "CLE"
+      "team": "LAC"
     },
     "1144": {
       "full_name": "Cole Beasley",
@@ -341,6 +341,16 @@
         "K"
       ],
       "team": "DET"
+    },
+    "11557": {
+      "full_name": "Joe Milton",
+      "first_name": "Joe",
+      "last_name": "Milton",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "PHI"
     },
     "11559": {
       "full_name": "Michael Penix Jr.",
@@ -1025,6 +1035,16 @@
       ],
       "team": "NYG"
     },
+    "12483": {
+      "full_name": "Jack Bech",
+      "first_name": "Jack",
+      "last_name": "Bech",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "LV"
+    },
     "12484": {
       "full_name": "Jayden Higgins",
       "first_name": "Jayden",
@@ -1445,6 +1465,16 @@
       ],
       "team": "PHI"
     },
+    "13269": {
+      "full_name": "Fernando Mendoza",
+      "first_name": "Fernando",
+      "last_name": "Mendoza",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "LV"
+    },
     "13274": {
       "full_name": "Germie Bernard",
       "first_name": "Germie",
@@ -1585,6 +1615,16 @@
       ],
       "team": "MIA"
     },
+    "13322": {
+      "full_name": "Sam Roush",
+      "first_name": "Sam",
+      "last_name": "Roush",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "CHI"
+    },
     "13330": {
       "full_name": "Kenyon Sadiq",
       "first_name": "Kenyon",
@@ -1634,6 +1674,16 @@
         "TE"
       ],
       "team": "PHI"
+    },
+    "13394": {
+      "full_name": "Josh Cameron",
+      "first_name": "Josh",
+      "last_name": "Cameron",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "JAX"
     },
     "13413": {
       "full_name": "Cyrus Allen",
@@ -1750,6 +1800,16 @@
       "fantasy_positions": [
         "RB"
       ]
+    },
+    "13968": {
+      "full_name": "Drew Stevens",
+      "first_name": "Drew",
+      "last_name": "Stevens",
+      "position": "K",
+      "fantasy_positions": [
+        "K"
+      ],
+      "team": "WAS"
     },
     "1408": {
       "full_name": "Le'Veon Bell",
@@ -2038,7 +2098,8 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ]
+      ],
+      "team": "SF"
     },
     "2214": {
       "full_name": "Cameron Brate",
@@ -3184,8 +3245,7 @@
       "position": "QB",
       "fantasy_positions": [
         "QB"
-      ],
-      "team": "TB"
+      ]
     },
     "4602": {
       "full_name": "Robert Tonyan",
@@ -3223,8 +3283,7 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": "HOU"
+      ]
     },
     "4741": {
       "full_name": "Dan Arnold",
@@ -3543,8 +3602,7 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ],
-      "team": "PIT"
+      ]
     },
     "5089": {
       "full_name": "Mike White",
@@ -3927,7 +3985,8 @@
       "position": "QB",
       "fantasy_positions": [
         "QB"
-      ]
+      ],
+      "team": "ATL"
     },
     "5872": {
       "full_name": "Deebo Samuel Sr.",
@@ -4344,8 +4403,7 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": "WAS"
+      ]
     },
     "6694": {
       "full_name": "D'Ernest Johnson",
@@ -4381,8 +4439,7 @@
       "position": "QB",
       "fantasy_positions": [
         "QB"
-      ],
-      "team": "ATL"
+      ]
     },
     "6770": {
       "full_name": "Joe Burrow",
@@ -4480,7 +4537,8 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ]
+      ],
+      "team": "WAS"
     },
     "6804": {
       "full_name": "Jordan Love",
@@ -4566,8 +4624,7 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": "CAR"
+      ]
     },
     "6843": {
       "full_name": "Albert Okwuegbunam",
@@ -4681,7 +4738,8 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ]
+      ],
+      "team": "PIT"
     },
     "6927": {
       "full_name": "Quez Watkins",
@@ -4848,8 +4906,7 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ],
-      "team": "MIN"
+      ]
     },
     "7062": {
       "full_name": "Rodrigo Blankenship",
@@ -5475,7 +5532,8 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ]
+      ],
+      "team": "CHI"
     },
     "8130": {
       "full_name": "Trey McBride",
@@ -6348,8 +6406,7 @@
       "position": "QB",
       "fantasy_positions": [
         "QB"
-      ],
-      "team": "PIT"
+      ]
     },
     "9753": {
       "full_name": "Zach Charbonnet",
