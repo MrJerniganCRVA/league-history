@@ -479,7 +479,8 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ]
+      ],
+      "team": "PHI"
     },
     "11583": {
       "full_name": "Jonathon Brooks",
@@ -982,8 +983,7 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": "PHI"
+      ]
     },
     "12469": {
       "full_name": "Dylan Sampson",
@@ -1284,6 +1284,16 @@
         "QB"
       ],
       "team": "TEN"
+    },
+    "12524": {
+      "full_name": "Shedeur Sanders",
+      "first_name": "Shedeur",
+      "last_name": "Sanders",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "CLE"
     },
     "12526": {
       "full_name": "Tetairoa McMillan",
@@ -1614,6 +1624,16 @@
         "WR"
       ],
       "team": "MIA"
+    },
+    "13317": {
+      "full_name": "Ted Hurst III",
+      "first_name": "Ted",
+      "last_name": "Hurst III",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "TB"
     },
     "13322": {
       "full_name": "Sam Roush",
@@ -2667,7 +2687,8 @@
       "position": "QB",
       "fantasy_positions": [
         "QB"
-      ]
+      ],
+      "team": "NE"
     },
     "3423": {
       "full_name": "Robbie Chosen",
@@ -3227,7 +3248,7 @@
       "fantasy_positions": [
         "QB"
       ],
-      "team": "JAX"
+      "team": "SEA"
     },
     "4531": {
       "full_name": "Ricky Seals-Jones",
@@ -3283,7 +3304,8 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ]
+      ],
+      "team": "HOU"
     },
     "4741": {
       "full_name": "Dan Arnold",
@@ -3602,7 +3624,8 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ]
+      ],
+      "team": "DAL"
     },
     "5089": {
       "full_name": "Mike White",
@@ -4403,7 +4426,8 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ]
+      ],
+      "team": "TB"
     },
     "6694": {
       "full_name": "D'Ernest Johnson",
@@ -4558,7 +4582,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "DEN"
+      "team": "JAX"
     },
     "6813": {
       "full_name": "Jonathan Taylor",
@@ -4618,13 +4642,14 @@
       "team": "CHI"
     },
     "6828": {
-      "full_name": "AJ Dillon",
-      "first_name": "AJ",
+      "full_name": "A.J. Dillon",
+      "first_name": "A.J.",
       "last_name": "Dillon",
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ]
+      ],
+      "team": "PHI"
     },
     "6843": {
       "full_name": "Albert Okwuegbunam",
@@ -4652,7 +4677,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "ARI"
+      "team": "BAL"
     },
     "6850": {
       "full_name": "Harrison Bryant",
@@ -5108,8 +5133,7 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": "PHI"
+      ]
     },
     "7562": {
       "full_name": "Tutu Atwell",
