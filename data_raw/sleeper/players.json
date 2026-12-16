@@ -1005,6 +1005,16 @@
       ],
       "team": "IND"
     },
+    "12472": {
+      "full_name": "Raheim Sanders",
+      "first_name": "Raheim",
+      "last_name": "Sanders",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "CLE"
+    },
     "12474": {
       "full_name": "Woody Marks",
       "first_name": "Woody",
@@ -1771,6 +1781,26 @@
       "fantasy_positions": [
         "WR"
       ]
+    },
+    "13545": {
+      "full_name": "Trey Smack",
+      "first_name": "Trey",
+      "last_name": "Smack",
+      "position": "K",
+      "fantasy_positions": [
+        "K"
+      ],
+      "team": "GB"
+    },
+    "13670": {
+      "full_name": "Harrison Wallace III",
+      "first_name": "Harrison",
+      "last_name": "Wallace III",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "ARI"
     },
     "1373": {
       "full_name": "Geno Smith",
@@ -2810,7 +2840,8 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ]
+      ],
+      "team": "SEA"
     },
     "4029": {
       "full_name": "Dalvin Cook",
@@ -3656,13 +3687,14 @@
       ]
     },
     "5113": {
-      "full_name": "Cedrick Wilson",
+      "full_name": "Cedrick Wilson Jr.",
       "first_name": "Cedrick",
-      "last_name": "Wilson",
+      "last_name": "Wilson Jr.",
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ]
+      ],
+      "team": "DET"
     },
     "5119": {
       "full_name": "Jason Sanders",
