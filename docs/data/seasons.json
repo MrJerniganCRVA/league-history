@@ -3,7 +3,7 @@
     "site_title": "Ardi's Bad Trade Bazaar and Emporium",
     "data_through": {
       "season": 2026,
-      "week": 14
+      "week": 15
     },
     "platforms": [
       "sleeper"
@@ -138,7 +138,7 @@
     {
       "season": 2026,
       "platform": "sleeper",
-      "status": "in_season",
+      "status": "post_season",
       "managers": [
         "dinkleburg",
         "drinkinurbeers",

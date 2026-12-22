@@ -983,7 +983,8 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ]
+      ],
+      "team": "NO"
     },
     "12469": {
       "full_name": "Dylan Sampson",
@@ -1464,6 +1465,16 @@
         "WR"
       ],
       "team": "LAR"
+    },
+    "12787": {
+      "full_name": "Josh Williams",
+      "first_name": "Josh",
+      "last_name": "Williams",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "TB"
     },
     "12961": {
       "full_name": "Ryan Fitzgerald",
@@ -3335,8 +3346,7 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": "HOU"
+      ]
     },
     "4741": {
       "full_name": "Dan Arnold",
@@ -3815,7 +3825,8 @@
       "position": "K",
       "fantasy_positions": [
         "K"
-      ]
+      ],
+      "team": "PIT"
     },
     "5248": {
       "full_name": "Gus Edwards",
@@ -4337,7 +4348,8 @@
       "position": "WR",
       "fantasy_positions": [
         "WR"
-      ]
+      ],
+      "team": "MIN"
     },
     "6151": {
       "full_name": "Miles Sanders",
@@ -5097,8 +5109,7 @@
       "position": "RB",
       "fantasy_positions": [
         "RB"
-      ],
-      "team": "DEN"
+      ]
     },
     "7538": {
       "full_name": "Zach Wilson",
@@ -5469,7 +5480,7 @@
       "fantasy_positions": [
         "K"
       ],
-      "team": "BAL"
+      "team": "WAS"
     },
     "8110": {
       "full_name": "Jake Ferguson",
@@ -5502,14 +5513,14 @@
       "team": "ATL"
     },
     "8116": {
-      "full_name": "Pierre Strong Jr.",
+      "full_name": "Pierre Strong",
       "first_name": "Pierre",
-      "last_name": "Strong Jr.",
+      "last_name": "Strong",
       "position": "RB",
       "fantasy_positions": [
         "RB"
       ],
-      "team": "GB"
+      "team": "PIT"
     },
     "8117": {
       "full_name": "Jalen Tolbert",

@@ -548,5 +548,9 @@
 {"season": 2026, "week": 14, "platform": "sleeper", "game_type": "regular", "team_a": "ryanlboysboys", "score_a": 102.54, "team_b": "drinkinurbeers", "score_b": 84.48, "winner": "ryanlboysboys"},
 {"season": 2026, "week": 14, "platform": "sleeper", "game_type": "regular", "team_a": "sackodeeznutz", "score_a": 102.48, "team_b": "ovisnipes", "score_b": 122.88, "winner": "ovisnipes"},
 {"season": 2026, "week": 14, "platform": "sleeper", "game_type": "regular", "team_a": "shoetouch", "score_a": 82.2, "team_b": "propersian93", "score_b": 99.58, "winner": "propersian93"},
-{"season": 2026, "week": 14, "platform": "sleeper", "game_type": "regular", "team_a": "stretcharmstrong92", "score_a": 95.86, "team_b": "kempsucks421", "score_b": 79.46, "winner": "stretcharmstrong92"}
+{"season": 2026, "week": 14, "platform": "sleeper", "game_type": "regular", "team_a": "stretcharmstrong92", "score_a": 95.86, "team_b": "kempsucks421", "score_b": 79.46, "winner": "stretcharmstrong92"},
+{"season": 2026, "week": 15, "platform": "sleeper", "game_type": "playoff", "team_a": "dinkleburg", "score_a": 76.08, "team_b": "kempsucks421", "score_b": 52.08, "winner": "dinkleburg"},
+{"season": 2026, "week": 15, "platform": "sleeper", "game_type": "consolation", "team_a": "sackodeeznutz", "score_a": 76.94, "team_b": "kempbartlett", "score_b": 97.82, "winner": "kempbartlett"},
+{"season": 2026, "week": 15, "platform": "sleeper", "game_type": "consolation", "team_a": "shoetouch", "score_a": 110.4, "team_b": "oriontheblacksmith", "score_b": 104.14, "winner": "shoetouch"},
+{"season": 2026, "week": 15, "platform": "sleeper", "game_type": "playoff", "team_a": "stretcharmstrong92", "score_a": 81.6, "team_b": "ovisnipes", "score_b": 97.38, "winner": "ovisnipes"}
 ]
